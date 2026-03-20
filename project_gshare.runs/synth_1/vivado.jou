@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Fri Mar 20 15:15:02 2026
+# Process ID: 33572
+# Current directory: C:/VivadoProjects/project_gshare/project_gshare.runs/synth_1
+# Command line: vivado.exe -log branch_gshare.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source branch_gshare.tcl
+# Log file: C:/VivadoProjects/project_gshare/project_gshare.runs/synth_1/branch_gshare.vds
+# Journal file: C:/VivadoProjects/project_gshare/project_gshare.runs/synth_1\vivado.jou
+# Running On: AKSHAYA, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 8, Host memory: 16870 MB
+#-----------------------------------------------------------
+source branch_gshare.tcl -notrace
